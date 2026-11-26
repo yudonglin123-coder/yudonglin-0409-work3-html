@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>城市旅行写生本交流夜</title>
+<style>
+body {
+    font-family: "Microsoft YaHei", Arial, sans-serif;
+    background: linear-gradient(135deg, #edf7f7, #f3fafa);
+    color: #3b3025;
+    text-align: center;
+}
+
+
+.page {
+    display: inline-block;
+    background-color: #E3F7F7;
+    box-shadow: 0 0 30px rgba(80, 58, 35, 0.25);
+    text-align: left;
+    max-width: 720px;
+}
+
+/*并集选择器 */
+h1, h2, h3, h4, h5, h6 {
+    color: #3c5c60;
+    letter-spacing:1px;
+}
+
+/*选择器 p#强调放大加粗变色 */
+p#intro {
+    font-size: 140%;
+    font-weight: bold;
+    color:#c8493b;
+}
+
+/* 表格标题辅助类 */
+.section-title {
+    text-align:center;
+}
+
+table {
+    width:100%;
+    background-color:#e8f4f4;
+    font-size:90%;
+}
+th {
+    background-color:#cde6e6;
+    font-weight:bold;
+    text-align:left;
+    line-height:2.2;
+}
+td {
+    line-height:2.0;
+}
+
+/*后代选择器  */
+div table a {
+    font-weight:bold;
+    font-size:110%;
+    color:#2c5c63;
+}
+
+/* 链接伪类*/
+a:link {
+    color:#226670;
+    text-decoration:none;
+}
+a:visited {
+    color:#38595c;
+    text-decoration:none;
+}
+a:hover {
+    color:#008899;
+    text-decoration:underline;
+}
+a:active {
+    color:#dd3333;
+    text-decoration:underline;
+}
+
+/*带类名链接 */
+a.red:link {
+    color:#f72008;
+}
+a.red:active {
+    color:#db6a1a;
+}
+a.blue:link {
+    color:#1b5eaa;
+}
+a.blue:active {
+    color:#14eae3;
+}
+
+/*伪元素  */
+p::first-letter {
+    font-size:180%;
+    color:#2c5c63;
+}
+div::first-line {
+    color:#225559;
+    font-weight:bold;
+}
+
+/*底部公告样式 */
+.notice {
+    font-size:90%;
+    line-height:1.6;
+}
+
+/*分割线*/
+.divider {
+    height:1px;
+    background: linear-gradient(to right, rgba(60,92,96,0), rgba(60,92,96,0.6), rgba(60,92,96,0));
+}
+img.qsh-img {
+    max-width: 90%;
+    height: auto;
+    display:block;
+    margin:10px auto;
+}
+</style>
+</head>
+<body>
+<div class="page">
+    <!--顶部标题区 -->
+    <div>
+        <h1 class="section-title">曲水亭街｜城市旅行写生本交流夜 · City Sketchbook Night</h1>
+    </div>
+    <div class="divider"></div><br>
+
+    <!--活动介绍区 -->
+    <div>
+        <h2 id="intro" class="section-title">活动简介</h2>
+        <p>每一次journey都值得被笔尖记录下来，城市的砖瓦、河畔晚风、街边烟火，都可以收纳进你的写生本。无论绘画基础深浅，都欢迎来分享你的速写作品。</p>
+        <p>travel不只是奔赴远方，济南老城的街巷就藏着无数动人风景。我们会互相翻看写生手账，交流取景、线条上色的小技巧，一起感受用画笔记录城市的乐趣。</p>
+        <p id="intro">本次交流席位有限，参与活动请尽量携带自己的写生本与绘画工具，报名成功后等待通知！</p>
+    </div>
+    <br><div class="divider"></div><br>
+
+    <!--活动报名信息表格区 -->
+    <div>
+        <h3 class="section-title">活动报名登记表</h3>
+        <table>
+            <tr>
+                <th>编号</th>
+                <th>姓名</th>
+                <th>手机号</th>
+                <th>擅长速写题材</th>
+                <th>是否携带写生作品</th>
+            </tr>
+            <tr>
+                <td>01</td>
+                <td><a href="#">张一</a></td>
+                <td>130****9999</td>
+                <td>老建筑街景速写</td>
+                <td>是</td>
+            </tr>
+            <tr>
+                <td>02</td>
+                <td>李二</td>
+                <td>198****8544</td>
+                <td>风景淡彩手绘</td>
+                <td>是</td>
+            </tr>
+            <tr>
+                <td>03</td>
+                <td>王三</td>
+                <td>132****8788</td>
+                <td>人物生活速写</td>
+                <td>否</td>
+            </tr>
+        </table>
+    </div>
+    <br><div class="divider"></div><br>
+
+    <!--页面链接区 -->
+    <div class="section-title">
+        <p>
+            <a class="red" href="https://hongchenwusdnu.github.io/bookstore/job4.html">旅途速写往期照片</a><br>
+            <a class="blue" href="work2.html">速写记录在线咨询</a>
+            <!-- 曲水亭街图片 -->
+    <img class="qsh-img" src="qsh.jpg" alt="济南曲水亭街">
+        </p>
+    </div>
+    <br><div class="divider"></div><br>
+
+    <!--底部公告区 -->
+    <div class="notice">
+        活动地点：社团304活动室，曲水亭街附近文创楼二楼。<br>
+        活动时间：每周六晚上19:00，请尽量提前十分钟到场签到。<br>
+        温馨提示：现场备少量画材，建议自带写生本、铅笔等个人工具。
+    </div>
+    <br>
+</div>
+</body>
+</html>
